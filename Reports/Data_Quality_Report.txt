@@ -1,0 +1,39 @@
+SALES PERFORMANCE DATA QUALITY REPORT
+========================================
+Input file: Dataset/Sales_Performance_Dataset.xlsx
+Output file: Dataset/Clean_Sales_Performance_Dataset_Validated.csv
+Rows: 5000
+Source columns: 14
+Output columns: 18
+Exact duplicate rows: 0
+Rows with duplicated Order_ID (all occurrences): 0
+Invalid/missing Order_Date: 0
+Negative Quantity rows: 0
+Non-positive Unit_Price rows: 0
+Negative Sales rows: 0
+Negative Profit rows (may be valid losses): 0
+Discount outside [0, 1]: 0
+Sales formula mismatches above 0.02 currency units: 0
+Maximum absolute Sales formula difference: 0.005000
+
+Missing values by column:
+  Order_ID: 0
+  Order_Date: 0
+  Customer_ID: 0
+  City: 0
+  Region: 0
+  Segment: 0
+  Category: 0
+  Product: 0
+  Quantity: 0
+  Unit_Price: 0
+  Discount: 0
+  Sales: 0
+  Profit: 0
+  Salesperson: 0
+
+Notes:
+- No rows were automatically deleted.
+- Sales and Profit values were not overwritten.
+- Negative Profit can represent a genuine loss and should be analyzed, not removed automatically.
+- Confirm the discount scale and sales formula against the business rules before treating flags as errors.

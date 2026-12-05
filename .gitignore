@@ -1,10 +1,13 @@
-# Python virtual environment
+
+# Python virtual environments
 venv/
 .venv/
 
 # Python cache
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
 # VS Code
 .vscode/
@@ -12,12 +15,19 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Python environment files
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
 
 # Temporary files
 *.tmp
 *.temp
+*.log
 
 # Power BI temporary/backup files
 *.pbit
@@ -25,3 +35,15 @@ __pycache__/
 # Excel temporary files
 ~$*.xlsx
 ~$*.xls
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+# Legacy project files retained locally
+Archive/
